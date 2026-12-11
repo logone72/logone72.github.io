@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="329" viewBox="0 0 720 329" role="img" aria-labelledby="title desc">
+  <title id="title">같은 주소와 각 브라우저의 쿠키 저장소</title>
+  <desc id="desc">카카오톡에서 로그인한 계정 페이지의 주소만 외부 브라우저로 넘어가고 각 브라우저는 자신의 쿠키 저장소를 사용합니다.</desc>
+  <rect width="720" height="329" rx="24" fill="#f3f6fa"/>
+  <g font-family="system-ui, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" fill="#162338">
+    <rect x="28" y="30" width="245" height="266" rx="21" fill="#fff8e6" stroke="#e6d299" stroke-width="2"/>
+    <rect x="447" y="30" width="245" height="266" rx="21" fill="#e9f1fe" stroke="#c7d7ee" stroke-width="2"/>
+    <g font-size="24" font-weight="750">
+      <text x="50" y="73">카카오톡</text>
+      <text x="469" y="73">외부 브라우저</text>
+    </g>
+    <rect x="50" y="92" width="201" height="42" rx="11" fill="#fff" stroke="#dbcca4"/>
+    <rect x="469" y="92" width="201" height="42" rx="11" fill="#fff" stroke="#c7d7ee"/>
+    <g font-family="ui-monospace, monospace" font-size="18" fill="#354862">
+      <text x="63" y="119">/account</text>
+      <text x="482" y="119">/account</text>
+    </g>
+    <path d="M286 113h146m-10-8 10 8-10 8" fill="none" stroke="#3b506c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="359" y="93" text-anchor="middle" font-size="19" font-weight="700">URL 전달</text>
+    <path d="M50 161h201m218 0h201" fill="none" stroke="#c3cbd7" stroke-width="2" stroke-dasharray="4 6"/>
+    <g font-size="20" font-weight="700">
+      <text x="50" y="201">쿠키 저장소</text>
+      <text x="469" y="201">쿠키 저장소</text>
+    </g>
+    <rect x="50" y="217" width="201" height="47" rx="11" fill="#ffebad"/>
+    <rect x="469" y="217" width="201" height="47" rx="11" fill="#fff" stroke="#c7d7ee"/>
+    <g font-size="19">
+      <text x="63" y="247" fill="#604917">세션 쿠키 있음</text>
+      <text x="482" y="247" fill="#30527e">세션 쿠키 없음</text>
+    </g>
+  </g>
+</svg>

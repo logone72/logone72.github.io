@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="322" viewBox="0 0 720 322" role="img" aria-labelledby="title desc">
+  <title id="title">현재 주소를 외부 브라우저로 넘기는 순서</title>
+  <desc id="desc">웹페이지가 링크를 표시하고, 사용자가 누르면 카카오톡이 스킴을 처리하며, 외부 브라우저가 URL을 새로 여는 순서</desc>
+  <rect width="720" height="322" rx="24" fill="#f3f6fa"/>
+  <g font-family="system-ui, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif" fill="#162338">
+    <rect x="35" y="33" width="650" height="66" rx="19" fill="#e5efff"/>
+    <rect x="35" y="128" width="650" height="66" rx="19" fill="#ffebad"/>
+    <rect x="35" y="223" width="650" height="66" rx="19" fill="#fff" stroke="#c9d4e2" stroke-width="2"/>
+    <path d="M74 101v24m-5-6 5 6 5-6m-5 77v24m-5-6 5 6 5-6" fill="none" stroke="#526581" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="74" cy="66" r="17" fill="#204b86"/>
+    <circle cx="74" cy="161" r="17" fill="#795416"/>
+    <circle cx="74" cy="256" r="17" fill="#3b506c"/>
+    <g text-anchor="middle" font-size="18" font-weight="750" fill="#fff">
+      <text x="74" y="72">1</text><text x="74" y="167">2</text><text x="74" y="262">3</text>
+    </g>
+    <g font-size="23" font-weight="750">
+      <text x="110" y="74">웹페이지</text>
+      <text x="110" y="169">카카오톡 앱</text>
+      <text x="110" y="264">외부 브라우저</text>
+    </g>
+    <g font-size="21" fill="#354862">
+      <text x="287" y="74">KAKAOTALK 확인 후 링크 표시</text>
+      <text x="287" y="169">링크를 누르면 openExternal 처리</text>
+      <text x="287" y="264">전달받은 URL로 페이지 요청</text>
+    </g>
+  </g>
+</svg>
